@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0225-implement-stack-using-queues](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0456-132-pattern](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
@@ -258,4 +259,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0456-132-pattern) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
