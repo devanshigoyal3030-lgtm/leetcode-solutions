@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [0844-backspace-string-compare](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1768-merge-strings-alternately](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0905-sort-array-by-parity](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0922-sort-array-by-parity-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1652-defuse-the-bomb](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1652-defuse-the-bomb) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0922-sort-array-by-parity-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1833-maximum-ice-cream-bars](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2974-minimum-number-game](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/2974-minimum-number-game) |
 ## Greedy
@@ -174,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0771-jewels-and-stones) |
+| [1202-smallest-string-with-swaps](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
@@ -270,4 +274,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/devanshigoyal3030-lgtm/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
